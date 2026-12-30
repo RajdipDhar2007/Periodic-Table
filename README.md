@@ -73,6 +73,10 @@
 </table>
 </div>
 
+<a href="https://rajdipdhar2007.github.io/Periodic-Table/periodic-table.html#labs/compare/Au+C+Ne+Bi"><img src="assets/screenshots/compare.webp" alt="Gold, carbon, neon and bismuth side by side as 3D samples, with their properties below" width="100%"></a>
+
+<div align="center"><sub><b>Compare.</b> Up to four real samples side by side. Drag one to turn it.</sub></div>
+
 ### What is inside
 
 | | |
@@ -84,7 +88,7 @@
 | **Nucleus** | Correct proton and neutron counts for any known isotope, with animated decays |
 | **Quarks** | The three quarks in a proton or neutron and the gluon field between them |
 | **Details** | Ranked properties, orbital box diagrams, ionization energies, measured spectra, isotopes, name origins and spoken names |
-| **Tools** | Compare up to four elements, and a molar mass calculator that reads formulas like `CuSO4·5H2O` |
+| **Tools** | Compare up to four elements as live 3D samples, and a molar mass calculator that reads formulas like `CuSO4·5H2O` |
 
 ## Learning that feels like a game
 
@@ -188,7 +192,7 @@ Periodic-Table/
 │   ├── data/               ← elements, nuclides, spectra, molecules
 │   ├── engine.js           ← renderer, lighting, quality control
 │   ├── materials.js  specimens.js  lattice.js  quantum.js
-│   ├── table.js  stage.js  labs.js      ← the 3D scenes
+│   ├── table.js  stage.js  labs.js  compare.js  ← the 3D scenes
 │   ├── game.js  play.js  learn.js       ← XP, games, lessons
 │   └── ui.js  panel.js  main.js
 ├── vendor/                 ← Three.js and fonts, with their licences

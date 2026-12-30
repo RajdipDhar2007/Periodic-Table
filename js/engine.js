@@ -77,7 +77,7 @@
       else { if (!trans.done) { trans.done = true; trans.fn(); } const a = 1 - U.smooth((k - .5) * 2); f.uZoom.value = a * .3 * trans.dir; f.uFade.value = a * a; if (k >= 1) { trans = null; f.uZoom.value = f.uFade.value = 0; } }
     }
     if (insetGoal) { let mv = false; for (const k in insetGoal) { const d = insetGoal[k] - E.inset[k]; if (Math.abs(d) > .5) { E.inset[k] += d * Math.min(1, dt * 7); mv = true; } else if (d) { E.inset[k] = insetGoal[k]; mv = true; } } if (mv && E.view) fit(E.view); }
-    if (!E.view) return; E.view.update && E.view.update(dt, E.time); E.renderer.info.reset(); E.view.prepass && E.view.prepass(E.renderer); E.composer.render(dt); PT.emit('frame', dt);
+    if (!E.view) return; E.view.update && E.view.update(dt, E.time); E.renderer.info.reset(); if (E.pre && !trans) E.pre(dt, E.time); E.view.prepass && E.view.prepass(E.renderer); E.composer.render(dt); PT.emit('frame', dt);
   }
   E.snapshot = () => { E.composer.render(0); return new Promise(r => E.renderer.domElement.toBlob(r, 'image/png')); };
 

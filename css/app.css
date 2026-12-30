@@ -344,6 +344,10 @@ input::placeholder{color:var(--mut)}
 .cmp .hd select{width:100%}
 .cmp .hd>div{min-width:0;display:grid;gap:8px;justify-items:start}
 .ball{width:calc(var(--s)*96px);height:calc(var(--s)*96px);border-radius:50%;background:radial-gradient(circle at 34% 28%,#fff,var(--c) 32%,color-mix(in srgb,var(--c) 30%,#000) 88%)}
+.spec{display:block;width:100%;max-width:300px;aspect-ratio:1;border-radius:12px;overflow:hidden;background:#08080a;border:1px solid var(--line);cursor:grab;touch-action:pan-y;-webkit-user-select:none;user-select:none}
+.spec:hover{border-color:var(--mut)}
+.spec:active{cursor:grabbing}
+.spec canvas{display:block;width:100%;height:100%;touch-action:pan-y}
 .cmp i{display:block;height:5px;margin-top:5px;border-radius:3px;background:linear-gradient(90deg,var(--c) calc(var(--w)*100%),rgba(255,255,255,.1) 0)}
 .cmp b{font-weight:560}
 .cmp .top b{font-weight:750;color:var(--lamp)}
