@@ -19,10 +19,16 @@
 
 **118 realistic samples on a 3D wall. Open one, then keep zooming: crystal, atom, nucleus, quarks.<br>Six games, eight lessons and three 3D labs. No install, no build step, works offline.**
 
+**It is live. Jump straight in:** [the wall](https://rajdipdhar2007.github.io/Periodic-Table/periodic-table.html) · [melt gold](https://rajdipdhar2007.github.io/Periodic-Table/periodic-table.html#element/79) · [inside a uranium nucleus](https://rajdipdhar2007.github.io/Periodic-Table/periodic-table.html#element/92/4) · [play Light detective](https://rajdipdhar2007.github.io/Periodic-Table/periodic-table.html#play/light) · [take a lesson](https://rajdipdhar2007.github.io/Periodic-Table/periodic-table.html#learn/stars) · [burn an element](https://rajdipdhar2007.github.io/Periodic-Table/periodic-table.html#labs/flame)
+
 </div>
 
 <a name="-see-it-in-action"></a>
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-see-still.webp"><img src="docs/art/title-see.webp" width="100%" alt="See it: See it in action"></picture>
+
+<a href="https://rajdipdhar2007.github.io/Periodic-Table/periodic-table.html"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/show-still.webp"><img src="docs/art/show.webp" width="100%" alt="A laptop on a lab bench plays the app: a gold nugget opens into its crystal, electron cloud and nucleus, then a bismuth crystal"></picture></a>
+
+<br>
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/dive-still.webp"><img src="docs/art/dive.webp" width="100%" alt="Opening gold on the wall, then diving from the nugget into its crystal lattice, electron cloud, nucleus and quarks"></picture>
 
@@ -120,7 +126,9 @@
 <a name="-quick-start"></a>
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-start-still.webp"><img src="docs/art/title-start.webp" width="100%" alt="Quick start"></picture>
 
-No install. No build. Just open it.
+**[Open the live site](https://rajdipdhar2007.github.io/Periodic-Table/periodic-table.html)** on a computer or phone. After the first visit it also opens offline.
+
+Or keep your own copy. No install, no build:
 
 ```bash
 git clone https://github.com/RajdipDhar2007/Periodic-Table.git
@@ -207,6 +215,6 @@ Found a wrong melting point? Want a new game, lesson or molecule? Jump in — se
 
 **Distributed under the [MIT License](LICENSE).**
 
-<sub>The title films are 3D scenes built and path traced in Blender for this README. The other films and screenshots are captured from the app itself. Models and textures from <a href="https://polyhaven.com">Poly Haven</a> (CC0).</sub>
+<sub>The title films and the laptop are 3D scenes built and path traced in Blender for this README. The other films and screenshots are captured from the app itself. Models and textures from <a href="https://polyhaven.com">Poly Haven</a> (CC0).</sub>
 
 </div>
