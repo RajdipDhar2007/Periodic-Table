@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Interactive Periodic Table — a Rajdip Dhar project" width="100%">
+<a href="https://rajdipdhar2007.github.io/Periodic-Table/periodic-table.html"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/hero-still.webp"><img src="docs/art/hero.webp" width="100%" alt="Periodic Table: all 118 elements as coloured enamel tiles in their real places, rippling over a chemist's bench with glowing flasks, a microscope and a model atom"></picture></a>
 
 <br>
 
@@ -21,9 +21,10 @@
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="">
+<a name="-see-it-in-action"></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-see-still.webp"><img src="docs/art/title-see.webp" width="100%" alt="See it: See it in action"></picture>
 
-## ⚡ See it in action
+<a href="https://rajdipdhar2007.github.io/Periodic-Table/periodic-table.html"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/show-still.webp"><img src="docs/art/show.webp" width="100%" alt="A laptop on the lab bench plays real screens of the app: the table, 3D atoms, heatmaps and the quiz"></picture></a>
 
 <div align="center">
 
@@ -42,9 +43,8 @@
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="">
-
-## 🔥 New: turn the table into a lab
+<a name="-new-turn-the-table-into-a-lab"></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-lab-still.webp"><img src="docs/art/title-lab.webp" width="100%" alt="The lab: New: turn the table into a lab"></picture>
 
 <div align="center">
 <table>
@@ -79,8 +79,6 @@
 | `←` `→` | Previous / next element (on an element page) |
 | `Esc` | Back to the table / close dialog / quit quiz |
 
-<img src="assets/divider.svg" width="100%" alt="">
-
 ## 🧪 Why you'll keep clicking
 
 | | |
@@ -96,15 +94,15 @@
 | ✨ **Polished motion** | Staggered tile entrance, glow on hover, smooth recolouring — respects `prefers-reduced-motion` |
 | 🪶 **One file** | No framework, no bundler, no `node_modules` |
 
-### 🎨 The ten families
+<a name="-the-ten-families"></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-families-still.webp"><img src="docs/art/title-families.webp" width="100%" alt="Ten families: The ten families"></picture>
 
 <div align="center">
 <img src="assets/categories.svg" alt="Alkali metal, alkaline earth, transition metal, post-transition, metalloid, nonmetal, halogen, noble gas, lanthanide, actinide" width="100%">
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="">
-
-## 🚀 Quick start
+<a name="-quick-start"></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-start-still.webp"><img src="docs/art/title-start.webp" width="100%" alt="Quick start"></picture>
 
 No install. No build. Just open it.
 
@@ -126,7 +124,8 @@ python -m http.server 8000
 > [!NOTE]
 > The 3D view loads Three.js and the fonts from a CDN, so you need an internet connection the first time.
 
-## 🎮 How to play
+<a name="-how-to-play"></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-play-still.webp"><img src="docs/art/title-play.webp" width="100%" alt="How to play"></picture>
 
 1. **Click** any tile to open its detailed 3D atom page
 2. **Type** in the search bar — try `Au`, `iron`, or `79`
@@ -136,7 +135,8 @@ python -m http.server 8000
 6. **Test yourself** with 🧠 **Quiz** and try to beat your personal best
 7. **Share** any element with its URL, e.g. `periodic-table.html#element/79`
 
-## 🛠️ Built with
+<a name="️-built-with"></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-built-still.webp"><img src="docs/art/title-built.webp" width="100%" alt="Built with"></picture>
 
 | Layer | Tech |
 |---|---|
@@ -146,7 +146,8 @@ python -m http.server 8000
 
 Works in any modern browser with WebGL — Chrome, Edge, Firefox, Safari.
 
-## 🗂️ Project layout
+<a name="️-project-layout"></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-map-still.webp"><img src="docs/art/title-map.webp" width="100%" alt="Layout: Project layout"></picture>
 
 ```text
 Periodic-Table/
@@ -159,15 +160,14 @@ Periodic-Table/
 └── LICENSE
 ```
 
-## 🤝 Contribute
+<a name="-contribute"></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-join-still.webp"><img src="docs/art/title-join.webp" width="100%" alt="Contribute"></picture>
 
 Found a wrong melting point? Want a new view, a dark/light toggle, isotopes, or electron orbitals? Jump in — see [`CONTRIBUTING.md`](CONTRIBUTING.md), or open an [issue](../../issues/new/choose).
 
-<img src="assets/divider.svg" width="100%" alt="">
-
 <div align="center">
 
-<a href="../../stargazers"><img src="assets/finale.svg" alt="Star this repo — a Rajdip Dhar project" width="100%"></a>
+<a href="https://github.com/RajdipDhar2007/Periodic-Table/stargazers"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/foot-still.webp"><img src="docs/art/foot.webp" width="100%" alt="A star is born: a gold star at the centre of an atom, with electrons in orbit, in front of the wall of tiles"></picture></a>
 
 <sub>Every ⭐ is a proton in this project's nucleus — it keeps the whole thing stable. Thank you!</sub>
 
@@ -177,5 +177,7 @@ Found a wrong melting point? Want a new view, a dark/light toggle, isotopes, or 
 [![Email](https://img.shields.io/badge/Email-rajdipdharcode@gmail.com-00d4ff?style=for-the-badge&logo=gmail&logoColor=0a1628)](mailto:rajdipdharcode@gmail.com)
 
 **Distributed under the [MIT License](LICENSE).**
+
+<sub>The films on this page are 3D scenes built and path traced in Blender for this README. The screens in them play the app's real screenshots. Models and textures from <a href="https://polyhaven.com">Poly Haven</a> (CC0).</sub>
 
 </div>
