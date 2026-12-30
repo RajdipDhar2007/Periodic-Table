@@ -17,82 +17,98 @@
 ![Dependencies](https://img.shields.io/badge/build_step-none-34d399?style=flat-square&labelColor=0a1628)
 ![Elements](https://img.shields.io/badge/elements-118-c084fc?style=flat-square&labelColor=0a1628)
 
-**118 elements. Every atom in 3D. Heatmaps, a heat-it-up slider and a quiz that's hard to put down. One HTML file. Zero build steps.**
+**118 realistic samples on a 3D wall. Open one, then keep zooming: crystal, atom, nucleus, quarks.<br>Six games, eight lessons and three 3D labs. No install, no build step, works offline.**
 
 </div>
 
 <a name="-see-it-in-action"></a>
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-see-still.webp"><img src="docs/art/title-see.webp" width="100%" alt="See it: See it in action"></picture>
 
-<a href="https://rajdipdhar2007.github.io/Periodic-Table/periodic-table.html"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/show-still.webp"><img src="docs/art/show.webp" width="100%" alt="A laptop on the lab bench plays real screens of the app: the table, 3D atoms, heatmaps and the quiz"></picture></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/dive-still.webp"><img src="docs/art/dive.webp" width="100%" alt="Opening gold on the wall, then diving from the nugget into its crystal lattice, electron cloud, nucleus and quarks"></picture>
+
+<div align="center"><sub>One element, five scales. Captured straight from the app, not mocked up.</sub></div>
+
+<br>
+
+<img src="assets/screenshots/wall.webp" alt="All 118 elements as lit display cases, each holding a 3D sample of the element" width="100%">
 
 <div align="center">
-
-<img src="assets/screenshots/table.png" alt="The full 118-element periodic table grid, colour coded by category" width="100%">
-
-<sub>The full table — centred, colour-coded, with live search and separated lanthanide &amp; actinide rows. Tiles cascade in on load.</sub>
-
-<br><br>
-
 <table>
 <tr>
-<td width="50%" align="center"><img src="assets/screenshots/atom-iron.png" alt="3D atom model of Iron with orbiting electrons"><br><sub><b>Iron (Fe)</b> — 26 electrons orbiting in real shells</sub></td>
-<td width="50%" align="center"><img src="assets/screenshots/atom-carbon.png" alt="3D atom model of Carbon"><br><sub><b>Carbon (C)</b> — drag, spin, zoom into the nucleus</sub></td>
+<td width="50%" align="center"><img src="assets/screenshots/carbon.webp" alt="A lump of graphite beside a cut diamond"><br><sub><b>Carbon.</b> The diamond is ray traced: light really bounces around inside the stone</sub></td>
+<td width="50%" align="center"><img src="assets/screenshots/bismuth.webp" alt="A rainbow-coloured bismuth hopper crystal"><br><sub><b>Bismuth.</b> Stepped crystals under a thin oxide film</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="assets/screenshots/orbital.webp" alt="The f orbital of uranium as a solid surface"><br><sub><b>Uranium 5f.</b> Orbitals computed from the hydrogen-like wavefunctions</sub></td>
+<td width="50%" align="center"><img src="assets/screenshots/nucleus.webp" alt="A uranium-238 nucleus next to a list of isotopes"><br><sub><b>Uranium-238.</b> Every known isotope, and you can make it decay</sub></td>
 </tr>
 </table>
-
 </div>
 
 <a name="-new-turn-the-table-into-a-lab"></a>
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-lab-still.webp"><img src="docs/art/title-lab.webp" width="100%" alt="The lab: New: turn the table into a lab"></picture>
 
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/heat-still.webp"><img src="docs/art/heat.webp" width="100%" alt="The whole table heats up and melts, then rises into towers and curls into a spiral"></picture>
+
+<div align="center"><sub>Heat all 118 at once, turn any property into towers, or rebuild the table as a spiral, globe or timeline.</sub></div>
+
+<br>
+
 <div align="center">
 <table>
 <tr>
-<td width="50%" align="center"><img src="assets/screenshots/view-state.png" alt="Table coloured by state of matter at 1800 kelvin"><br><sub><b>State @ temperature</b> — drag the slider (or hit <i>▶ Heat up</i>) and watch solids melt and boil</sub></td>
-<td width="50%" align="center"><img src="assets/screenshots/view-density.png" alt="Table coloured as a density heatmap"><br><sub><b>Density heatmap</b> — instantly see where the heavy hitters live</sub></td>
+<td width="50%" align="center"><img src="assets/screenshots/nuclides.webp" alt="A 3D landscape of all known nuclei"><br><sub><b>Nuclide landscape.</b> 3,383 nuclei. Follow uranium down to lead</sub></td>
+<td width="50%" align="center"><img src="assets/screenshots/flame.webp" alt="A strontium flame, a prism and its emission lines"><br><sub><b>Flame and prism.</b> Burn an element, split its light</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="assets/screenshots/view-melt.png" alt="Table coloured by melting point"><br><sub><b>Melting point</b> — find mercury, gallium and the tungsten extreme</sub></td>
-<td width="50%" align="center"><img src="assets/screenshots/quiz.png" alt="Quiz mode with names hidden"><br><sub><b>Quiz mode</b> — names and numbers vanish; you bring the knowledge</sub></td>
+<td width="50%" align="center"><img src="assets/screenshots/molecules.webp" alt="A 3D model of caffeine"><br><sub><b>Molecules.</b> 53 of them, from water to penicillin</sub></td>
+<td width="50%" align="center"><img src="assets/screenshots/learn.webp" alt="A lesson step about colliding neutron stars"><br><sub><b>Lessons.</b> Eight short tours that drive the 3D scene</sub></td>
 </tr>
 </table>
 </div>
 
-| Feature | What it does |
-|---|---|
-| 🎨 **Colour-by views** | Recolour all 118 tiles by **mass, melting point, boiling point, density or year of discovery**. Colours use percentile rank, so outliers don't wash out the map, and each tile shows its value. |
-| 🌡️ **State @ temperature** | Slide from 0 K to 6000 K and see which elements are **solid, liquid or gas** (at 1 atm). **▶ Heat up** animates the whole table through its phase changes. |
-| 🧠 **10-round quiz** | Six question types: find by name, atomic number, a masked description ("Who am I?"), discoverer, electron configuration, or family + period. Streak bonuses, a title at the end (*Curious Beginner → Nobel Laureate*), confetti, and a personal best saved in your browser. |
-| 🎲 **Random element** | One click to a random 3D atom. |
-| 💡 **Did-you-know ticker** | A rotating fun fact from the dataset — click it to jump to that element. |
-| ⌨️ **Keyboard shortcuts** | See below. |
-| 🔗 **Shareable views** | Link straight to a view, e.g. `periodic-table.html?view=state&temp=1800` |
-
-### ⌨️ Shortcuts
-
-| Key | Action |
-|---|---|
-| `/` | Focus search |
-| `R` | Random element |
-| `Q` | Start / quit the quiz |
-| `←` `→` | Previous / next element (on an element page) |
-| `Esc` | Back to the table / close dialog / quit quiz |
-
-## 🧪 Why you'll keep clicking
+### What is inside
 
 | | |
 |---|---|
-| 📊 **Complete 118-element grid** | Proper period/group layout with separated lanthanide and actinide rows |
-| 🔍 **Instant search** | By name, symbol, or atomic number — results light up as you type |
-| 🎛️ **Category filters** | Ten colour-coded families with live highlighting |
-| 🧲 **Smart hover tooltips** | Category, group/period, block and state — auto-positioned, never clipped |
-| 🌀 **A 3D atom for every element** | Orbiting electron shells, a pulsing nucleus, and a zoom-triggered **nucleus mode** that reveals individual protons and neutrons |
-| 🖱️ **Drag, scroll, pinch** | Mouse and touch support for rotating and zooming the model |
-| 🔗 **Shareable deep links** | `#element/11` opens Sodium directly — back/forward just work |
-| 📱 **Responsive** | Desktop, tablet and phone |
-| ✨ **Polished motion** | Staggered tile entrance, glow on hover, smooth recolouring — respects `prefers-reduced-motion` |
-| 🪶 **One file** | No framework, no bundler, no `node_modules` |
+| **The wall** | 118 lit cases with 3D samples. Six arrangements, 18 ways to colour it, a 0 to 6,000 K slider and a year-by-year discovery timeline |
+| **Sample** | Modelled on how each element is really kept: nuggets, crystals, ingots, ampoules, discharge tubes. Drag the slider and it glows, melts and boils |
+| **Structure** | The real crystal lattice with its unit cell. Atoms shake harder as it warms, then the lattice breaks down |
+| **Atom** | Electron cloud, every occupied orbital, or classic shells. Watch it filled one electron at a time |
+| **Nucleus** | Correct proton and neutron counts for any known isotope, with animated decays |
+| **Quarks** | The three quarks in a proton or neutron and the gluon field between them |
+| **Details** | Ranked properties, orbital box diagrams, ionization energies, measured spectra, isotopes, name origins and spoken names |
+| **Tools** | Compare up to four elements, and a molar mass calculator that reads formulas like `CuSO4·5H2O` |
+
+## Learning that feels like a game
+
+<div align="center">
+<table>
+<tr>
+<td width="50%" align="center"><img src="assets/screenshots/play.webp" alt="The Find it game asking the player to find an element"><br><sub><b>Find it.</b> Follow the clue to the right case</sub></td>
+<td width="50%" align="center"><img src="assets/screenshots/spectra.webp" alt="Four spectra to match against an unknown one"><br><sub><b>Light detective.</b> Match the barcode of light</sub></td>
+</tr>
+</table>
+</div>
+
+- **Six games:** Find it, Where does it live?, Atom builder, Mystery sample, Light detective and Symbol sprint
+- **Collect all 118:** each element has five scales to unlock
+- **Three small quests a day**, plus XP, levels and 18 badges
+- **No accounts, no ads, no lost streaks.** Progress stays in your browser, and missing a day costs nothing
+
+<img src="assets/screenshots/phone.webp" alt="Four phone screens: the wall, an atom, property towers and a game" width="100%">
+
+### Shortcuts
+
+| Key | Action |
+|---|---|
+| `/` | Search by name, symbol, number, use or discoverer |
+| `1` to `5` | Jump to a scale (on an element) |
+| `←` `→` | Previous or next element. On the wall, all four arrows move and `Enter` opens |
+| `R` | Random element |
+| `Q` | Start a quiz |
+| `P` | Save a picture |
+| `Esc` | Back |
 
 <a name="-the-ten-families"></a>
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-families-still.webp"><img src="docs/art/title-families.webp" width="100%" alt="Ten families: The ten families"></picture>
@@ -122,48 +138,61 @@ python -m http.server 8000
 …and visit `http://localhost:8000/periodic-table.html`.
 
 > [!NOTE]
-> The 3D view loads Three.js and the fonts from a CDN, so you need an internet connection the first time.
+> Everything is in the repository, including Three.js and the fonts, so it works with no internet connection. A graphics card helps. On weaker machines it lowers its own quality, and without WebGL you get a flat, readable table.
 
 <a name="-how-to-play"></a>
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-play-still.webp"><img src="docs/art/title-play.webp" width="100%" alt="How to play"></picture>
 
-1. **Click** any tile to open its detailed 3D atom page
-2. **Type** in the search bar — try `Au`, `iron`, or `79`
-3. **Tap a category** to spotlight a whole family
-4. **Colour by** density, melting point and more — then hit **State @ temp → ▶ Heat up** and watch the table melt
-5. **Drag** to rotate the atom, **scroll / pinch** to zoom — keep zooming in far enough to dive into the **nucleus**
-6. **Test yourself** with 🧠 **Quiz** and try to beat your personal best
-7. **Share** any element with its URL, e.g. `periodic-table.html#element/79`
+1. **Click a case** to open its element
+2. **Scroll in**, or use the scale on the left, to go from sample to quarks
+3. **Drag** to look around it, and move the temperature slider to melt it
+4. **Press "Heat it up"** on the wall and watch the whole table change state
+5. **Try a lesson**, then a game, and see how much stuck
+6. **Share a view** by its address: `#element/Au`, `#element/79/3` for the gold atom, `#labs/compare/Fe+Cu+Au`
 
 <a name="️-built-with"></a>
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-built-still.webp"><img src="docs/art/title-built.webp" width="100%" alt="Built with"></picture>
 
 | Layer | Tech |
 |---|---|
-| Markup / style / logic | Vanilla HTML · CSS · JavaScript — no frameworks |
-| 3D atoms | [Three.js](https://threejs.org/) (CDN) |
-| Typography | [Exo 2](https://fonts.google.com/specimen/Exo+2) · [Space Mono](https://fonts.google.com/specimen/Space+Mono) · [Rajdhani](https://fonts.google.com/specimen/Rajdhani) |
+| App | Vanilla HTML, CSS and JavaScript. No framework |
+| 3D | [Three.js](https://threejs.org/) r188, with custom shaders for metals, plasma, orbitals and the diamond |
+| Type | [Archivo](https://fonts.google.com/specimen/Archivo) and [Newsreader](https://fonts.google.com/specimen/Newsreader) |
 
-Works in any modern browser with WebGL — Chrome, Edge, Firefox, Safari.
+### Where the numbers come from
+
+| Data | Source |
+|---|---|
+| Spectral lines, ionization energies | [NIST Atomic Spectra Database](https://www.nist.gov/pml/atomic-spectra-database) |
+| Half-lives, decay modes, abundances | [IAEA Nuclear Data Services](https://www-nds.iaea.org/) |
+| Element properties, molecule shapes | [PubChem](https://pubchem.ncbi.nlm.nih.gov/periodic-table/) and [mendeleev](https://github.com/lmmentel/mendeleev) |
+
+**What is a model.** Nobody has photographed the inside of an atom. Orbitals here use hydrogen-like wavefunctions with a screened nuclear charge. Cloud radii are stretched so that inner shells are visible. Quarks are an artist's picture. Values for the heaviest elements are mostly predictions. The app says so where it matters.
 
 <a name="️-project-layout"></a>
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-map-still.webp"><img src="docs/art/title-map.webp" width="100%" alt="Layout: Project layout"></picture>
 
 ```text
 Periodic-Table/
-├── periodic-table.html     ← the entire app
-├── assets/                 ← README art (animated SVGs + screenshots)
-├── .github/                ← issue & PR templates
-├── CONTRIBUTING.md
-├── CODE_OF_CONDUCT.md
-├── SECURITY.md
+├── periodic-table.html     ← open this
+├── css/app.css
+├── js/
+│   ├── data/               ← elements, nuclides, spectra, molecules
+│   ├── engine.js           ← renderer, lighting, quality control
+│   ├── materials.js  specimens.js  lattice.js  quantum.js
+│   ├── table.js  stage.js  labs.js      ← the 3D scenes
+│   ├── game.js  play.js  learn.js       ← XP, games, lessons
+│   └── ui.js  panel.js  main.js
+├── vendor/                 ← Three.js and fonts, with their licences
+├── sw.js                   ← offline cache when hosted
+├── assets/  docs/          ← README art
 └── LICENSE
 ```
 
 <a name="-contribute"></a>
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-join-still.webp"><img src="docs/art/title-join.webp" width="100%" alt="Contribute"></picture>
 
-Found a wrong melting point? Want a new view, a dark/light toggle, isotopes, or electron orbitals? Jump in — see [`CONTRIBUTING.md`](CONTRIBUTING.md), or open an [issue](../../issues/new/choose).
+Found a wrong melting point? Want a new game, lesson or molecule? Jump in — see [`CONTRIBUTING.md`](CONTRIBUTING.md), or open an [issue](../../issues/new/choose).
 
 <div align="center">
 
@@ -178,6 +207,6 @@ Found a wrong melting point? Want a new view, a dark/light toggle, isotopes, or 
 
 **Distributed under the [MIT License](LICENSE).**
 
-<sub>The films on this page are 3D scenes built and path traced in Blender for this README. The screens in them play the app's real screenshots. Models and textures from <a href="https://polyhaven.com">Poly Haven</a> (CC0).</sub>
+<sub>The title films are 3D scenes built and path traced in Blender for this README. The other films and screenshots are captured from the app itself. Models and textures from <a href="https://polyhaven.com">Poly Haven</a> (CC0).</sub>
 
 </div>

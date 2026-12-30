@@ -1,0 +1,13 @@
+export * from 'three';
+export {OrbitControls} from 'three/examples/jsm/controls/OrbitControls.js';
+export {EffectComposer} from 'three/examples/jsm/postprocessing/EffectComposer.js';
+export {RenderPass} from 'three/examples/jsm/postprocessing/RenderPass.js';
+export {ShaderPass} from 'three/examples/jsm/postprocessing/ShaderPass.js';
+export {OutputPass} from 'three/examples/jsm/postprocessing/OutputPass.js';
+export {UnrealBloomPass} from 'three/examples/jsm/postprocessing/UnrealBloomPass.js';
+export {RoundedBoxGeometry} from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
+export {ConvexGeometry} from 'three/examples/jsm/geometries/ConvexGeometry.js';
+export {mergeGeometries, mergeVertices, toCreasedNormals} from 'three/examples/jsm/utils/BufferGeometryUtils.js';
+export {LineSegments2} from 'three/examples/jsm/lines/LineSegments2.js';
+export {LineSegmentsGeometry} from 'three/examples/jsm/lines/LineSegmentsGeometry.js';
+export {LineMaterial} from 'three/examples/jsm/lines/LineMaterial.js';

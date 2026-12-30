@@ -12,7 +12,7 @@
 
 ## Checklist
 
-- [ ] Still a single self-contained HTML file (no new build tooling)
+- [ ] Still opens by double-click and works offline (no build tooling or CDN links)
 - [ ] Tested in a desktop browser
 - [ ] Tested on mobile / touch (if layout, touch or 3D changed)
 - [ ] Screenshots or a recording attached (for visual changes)

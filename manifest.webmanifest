@@ -1,0 +1,1 @@
+{ "name": "Periodic Table in 3D", "short_name": "Periodic Table", "start_url": "periodic-table.html", "display": "standalone", "background_color": "#0b0c0e", "theme_color": "#0b0c0e", "description": "All 118 elements as realistic 3D samples, with lessons, labs and games.", "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }] }

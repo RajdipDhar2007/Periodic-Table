@@ -2,7 +2,7 @@
 
 ## Scope
 
-This project is a static, client-side HTML page. It has no backend, stores no user data and makes no authenticated requests. It loads Three.js and fonts from public CDNs.
+This project is a static, client-side HTML page. It has no backend, sends no user data anywhere and makes no authenticated requests. Learning progress is kept in the browser's local storage. Three.js and the fonts are included in the repository, so no code is loaded from other sites.
 
 ## Reporting a vulnerability
 
