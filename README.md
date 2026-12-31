@@ -4,6 +4,8 @@
 
 <br>
 
+<a href="https://rajdipdhar2007.github.io/Periodic-Table/periodic-table.html"><img src="docs/art/open.svg" width="330" alt="Open the Periodic Table in your browser. Free, nothing to download"></a>
+
 [![Live Demo](https://img.shields.io/badge/▶_LIVE_DEMO-00d4ff?style=for-the-badge&logoColor=white)](https://rajdipdhar2007.github.io/Periodic-Table/periodic-table.html)
 [![Star](https://img.shields.io/github/stars/RajdipDhar2007/Periodic-Table?style=for-the-badge&logo=github&color=ffd93d&labelColor=0a1628)](../../stargazers)
 [![Forks](https://img.shields.io/github/forks/RajdipDhar2007/Periodic-Table?style=for-the-badge&logo=git&color=818cf8&labelColor=0a1628)](../../fork)
