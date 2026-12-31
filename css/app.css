@@ -431,7 +431,7 @@ dialog::backdrop{background:rgba(5,6,8,.62);backdrop-filter:blur(5px)}
 /* Phone and small tablet */
 @media (max-width:819px){
 #top{grid-template-columns:1fr auto;padding:0 10px;height:52px}
-.brand small{display:none}
+.brand{gap:7px;font-size:14px}.brand small{font-size:12px;font-stretch:88%}
 #nav{position:fixed;z-index:20;inset:auto 0 0;justify-content:space-around;background:#111216f2;backdrop-filter:blur(16px);border-top:1px solid var(--line);padding:4px 6px calc(4px + var(--sab))}
 #nav a{flex:1;flex-direction:column;gap:2px;font-size:13px;padding:6px 4px}
 #nav svg{width:22px;height:22px}
